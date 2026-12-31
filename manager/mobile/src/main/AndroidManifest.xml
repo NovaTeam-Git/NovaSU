@@ -13,12 +13,12 @@
 
     <application
         android:name="org.bakasu.bakasu.KernelSUApplication"
-        android:icon="@mipmap/ic_launcher"
-        android:roundIcon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher_alt"
+        android:roundIcon="@mipmap/ic_launcher_alt">
         <activity
             android:name="org.bakasu.bakasu.ui.MainActivity"
             android:exported="true"
-            android:enabled="true"
+            android:enabled="false"
             android:launchMode="standard"
             android:documentLaunchMode="intoExisting"
             android:autoRemoveFromRecents="true"
@@ -76,7 +76,7 @@
         <activity
             android:name="org.bakasu.bakasu.ui.MainActivityAlias"
             android:exported="true"
-            android:enabled="false"
+            android:enabled="true"
             android:launchMode="standard"
             android:documentLaunchMode="intoExisting"
             android:autoRemoveFromRecents="true"

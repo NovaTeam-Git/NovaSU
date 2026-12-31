@@ -32,7 +32,7 @@ internal data class PlatformPreferences(
     val animationSpeed: Float = AnimationSpeed.Normal.multiplier,
     val predictiveBackAnimation: String = "",
     val predictiveBackExitDirection: String = "",
-    val useAltIcon: Boolean = false,
+    val useAltIcon: Boolean = true,
     val useBuiltinMonoFont: Boolean = false,
     val autoJailbreak: Boolean = false,
     val useSoftReboot: Boolean = false,

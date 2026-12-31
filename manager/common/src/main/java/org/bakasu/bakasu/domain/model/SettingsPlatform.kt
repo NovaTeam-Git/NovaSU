@@ -78,7 +78,7 @@ data class SettingsPlatformSnapshot(
     val dynamicColorSpec: ColorSpec.SpecVersion = SPEC_2021,
     val dynamicPaletteStyle: PaletteStyle = PaletteStyle.TonalSpot,
     val currentLocaleTag: String? = null,
-    val useAltIcon: Boolean = false,
+    val useAltIcon: Boolean = true,
     val cardAlpha: Float = 1f,
     val backgroundDim: Float = 0f,
     val customBackgroundEnabled: Boolean = false,
