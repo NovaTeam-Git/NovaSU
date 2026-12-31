@@ -25,7 +25,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BakaSU"
+rootProject.name = "NovaSU"
 include(":common", ":mobile", ":wear")
 include(":baselineprofile:mobile", ":baselineprofile:wear")
 include(":lint-rules")

@@ -15,6 +15,6 @@ class BakaSuIssueRegistry : IssueRegistry() {
     override val vendor = Vendor(
         vendorName = "BakaSU",
         identifier = "org.bakasu.bakasu.lint",
-        feedbackUrl = "https://github.com/Baka-SU/BakaSU/issues",
+        feedbackUrl = "https://github.com/NovaTeam-Git/NovaSU/issues",
     )
 }

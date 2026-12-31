@@ -19,7 +19,7 @@ class ManagerUpdateRepository(
     private companion object {
         const val UPDATE_CALL_TIMEOUT_SECONDS = 8L
         const val TAG = "ManagerUpdateRepository"
-        const val REPOSITORY = "Baka-SU/BakaSU"
+        const val REPOSITORY = "NovaTeam-Git/NovaSU"
         const val WORKFLOW_FILE = "build-manager.yml"
         const val BRANCH = "main"
 

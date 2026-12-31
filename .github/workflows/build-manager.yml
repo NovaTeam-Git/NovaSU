@@ -209,11 +209,11 @@ jobs:
         run: |
           build_args=("-Pcommit=${{ steps.commit.outputs.COMMIT_SHA }}")
           if [ "${{ github.event_name }}" == "pull_request" ]; then
-            export KSU_PACKAGE_NAME="com.resukisu.resukisu.pr${{github.event.pull_request.number}}"
+            export KSU_PACKAGE_NAME="com.nova.kernelsu.pr${{github.event.pull_request.number}}"
             build_args+=(-PIS_PR_BUILD=true "-PKSU_PACKAGE_NAME=$KSU_PACKAGE_NAME")
           elif [ "${{ github.ref_type }}" != "tag" ] && [ "${{ github.ref_name }}" != "main" ]; then
-            export KSU_PACKAGE_NAME="com.resukisu.resukisu.dev"
-            export KSU_NAME="BakaSU-DEV"
+            export KSU_PACKAGE_NAME="com.nova.kernelsu.dev"
+            export KSU_NAME="NovaSU-DEV"
             build_args+=("-PKSU_PACKAGE_NAME=$KSU_PACKAGE_NAME" "-PKSU_NAME=$KSU_NAME")
           fi
 
