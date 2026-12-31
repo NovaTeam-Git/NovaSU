@@ -149,7 +149,7 @@ subprojects {
                     }
                     // Installed Mobile Managers still match the flavorless filename.
                     val deviceSegment = if (device == "wear") "-wear" else ""
-                    output.outputFileName.set("BakaSU_${managerVersionName}_$managerVersionCode$deviceSegment$abiSegment-${variant.buildType}.apk")
+                    output.outputFileName.set("NovaSU_${managerVersionName}_$managerVersionCode$deviceSegment$abiSegment-${variant.buildType}.apk")
                 }
             }
         }
